@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "po_tokenpose_model.pth",
+      "run": "po_tokenpose",
+      "sha256": "7116aa6d15467be172ca9b9d9495556bd1496b96b2c4f9eef275d6f6337f573f",
+      "mb": 1.9
+    }
+  ]
+}
